@@ -1,129 +1,92 @@
 # 📊 Electric Vehicle Adoption Analytics Dashboard
 
 ## 🚀 Project Overview
+This project analyzes EV adoption using real-world population data and converts raw records into analysis-ready outputs for business decision-making.
 
-This project analyzes electric vehicle (EV) adoption trends using real-world population data and transforms raw records into analysis-ready outputs for business storytelling.
+It combines:
+- Python-based cleaning and exploratory analysis
+- Jupyter notebooks for stepwise analytics
+- Power BI for dashboard storytelling
+- Structured written findings for stakeholder communication
 
-The workflow combines:
-- **Data cleaning and exploratory analysis in Jupyter notebooks**
-- **Visual analytics in Power BI**
-- **Insight communication through a structured findings report**
-
-The objective is to help stakeholders understand market growth, technology mix (BEV vs PHEV), geographic concentration, and manufacturer/model performance.
-
----
-
-## 🎯 Business Goal
-
-Build an end-to-end analytics project that answers:
+## 🎯 Business Questions
 - How fast is EV adoption growing?
-- Is the market shifting toward BEVs or PHEVs?
+- Is demand shifting toward BEVs over PHEVs?
 - Which regions, manufacturers, and models dominate?
-- What does CAFV eligibility indicate about policy alignment and data quality?
-
----
+- What does CAFV eligibility reveal about incentive alignment and data quality?
 
 ## 📈 KPI Snapshot
-
-- 🚗 **Total Vehicles:** 150,440
-- 🔋 **Average Electric Range:** 67.86 miles
-- ⚡ **Total BEV Vehicles:** 116,767 (**77.62%**)
-- 🔌 **Total PHEV Vehicles:** 33,673 (**22.38%**)
-
----
+- Total Vehicles: 150,440
+- Average Electric Range: 67.86 miles
+- Total BEV Vehicles: 116,767 (77.62%)
+- Total PHEV Vehicles: 33,673 (22.38%)
 
 ## 🔍 Key Insights
+- BEVs are the dominant vehicle type, confirming a structural shift to fully electric mobility.
+- Adoption accelerated strongly after 2020, with peak volume in 2023.
+- Adoption is geographically concentrated in Washington State.
+- Tesla leads both manufacturer and model rankings by a large margin.
+- CAFV eligibility has a large unknown segment, indicating data quality improvement potential.
 
-- **BEV dominance:** BEVs hold over 77% share, confirming a strong shift toward fully electric mobility.
-- **Rapid growth phase:** Adoption accelerated sharply after 2020, with the highest volume observed in 2023.
-- **Geographic concentration:** EV adoption is heavily concentrated in Washington State, with Seattle-area hubs leading.
-- **Manufacturer concentration:** Tesla leads by a wide margin, indicating strong brand concentration in the market.
-- **Model preference:** Tesla Model Y and Model 3 are the most popular models; demand is skewed toward high-performance BEVs.
-- **CAFV data gap:** A large portion of records is marked as unknown CAFV eligibility, highlighting data-quality opportunity.
-
-Detailed narrative is available in [findings.md](findings.md).
-
----
+Detailed findings are documented in [reports/insights/ev_market_findings.md](reports/insights/ev_market_findings.md).
 
 ## 🛠️ Tech Stack
+- Language: Python
+- Libraries: Pandas, NumPy, Matplotlib, Seaborn
+- Notebook Environment: Jupyter
+- Dashboard Tool: Power BI
 
-- **Language:** Python
-- **Libraries:** Pandas, NumPy, Matplotlib, Seaborn
-- **Environment:** Jupyter Notebook
-- **Dashboarding:** Power BI (.pbix)
+## 🔄 Workflow
+1. Ingest raw EV data from CSV.
+2. Clean and standardize data for analysis.
+3. Perform EDA and KPI analysis in notebooks.
+4. Build an interactive Power BI dashboard.
+5. Summarize findings in a business-ready report.
 
----
-
-## 🔄 Project Workflow
-
-1. **Data Ingestion**
-   - Load raw EV population data from CSV.
-2. **Data Cleaning & Preparation**
-   - Handle missing values, standardize fields, and prepare analysis-ready datasets.
-3. **Exploratory Data Analysis (EDA)**
-   - Analyze adoption trends, EV type distribution, geography, and market leaders.
-4. **Dashboard Development**
-   - Build an interactive Power BI dashboard for KPI monitoring and storytelling.
-5. **Insight Documentation**
-   - Summarize business findings in a recruiter-friendly report.
-
----
-
-## 📂 Project Structure
-
+## 📂 Standard Project Structure
 ```text
 Electric Vehicle Analysis/
 ├── data/
 │   ├── raw/
-│   │   └── Electric_Vehicle_Population_Data.csv
+│   │   └── electric_vehicle_population_raw.csv
 │   └── processed/
-│       └── Electric_Vehicle_Population_Data_Cleaned.csv
+│       └── electric_vehicle_population_cleaned.csv
 ├── notebooks/
-│   ├── stage1.md
-│   ├── stage2.ipynb
-│   ├── stage3.ipynb
-│   └── stage4.ipynb
-├── figures/
-├── electric_vehicle_dashboard.pbix
-├── findings.md
+│   ├── 01_data_cleaning_preparation.ipynb
+│   ├── 02_exploratory_data_analysis.ipynb
+│   └── 03_kpi_trend_dashboard_analysis.ipynb
+├── dashboards/
+│   └── ev_adoption_dashboard.pbix
+├── reports/
+│   ├── figures/
+│   └── insights/
+│       └── ev_market_findings.md
+├── docs/
+│   └── notes/
+│       └── 01_project_stage_notes.md
 ├── requirements.txt
 └── README.md
 ```
 
----
-
 ## ▶️ How to Run
-
-1. Create and activate a virtual environment.
-2. Install dependencies:
+1. Create and activate a Python virtual environment.
+2. Install dependencies with:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-3. Open notebooks from the `notebooks/` folder in Jupyter.
-4. Open `electric_vehicle_dashboard.pbix` in Power BI Desktop to explore the dashboard.
-
----
+3. Run notebooks in sequence from the notebooks folder.
+4. Open dashboards/ev_adoption_dashboard.pbix in Power BI Desktop.
 
 ## 💡 Key Learnings
-
-- Built practical experience in EV domain analysis and KPI storytelling.
-- Strengthened skills in Python-based data cleaning and exploratory analytics.
-- Improved ability to convert analysis into decision-ready business insights.
-- Practiced presenting technical outputs in recruiter-friendly documentation.
-
----
+- End-to-end EV analytics workflow design
+- Practical data cleaning and EDA execution
+- KPI storytelling for business audiences
+- Recruiter-ready documentation and project packaging
 
 ## 🔮 Future Improvements
-
-- Add automated data validation checks before analysis.
-- Add trend forecasting for EV adoption by year and region.
-- Include charging-infrastructure data for deeper geographic context.
-- Publish a lightweight web version of dashboard insights.
-
----
-
-## 📬 Contact
-
-If you found this project useful or would like to collaborate, feel free to connect.
+- Add automated data-quality checks before EDA.
+- Add forecasting for region-level EV adoption.
+- Integrate charging infrastructure and policy datasets.
+- Publish dashboard insights to Power BI Service.
